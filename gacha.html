@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ガチャ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <div class="panel">
+            <h1>ガチャ</h1>
+            <div class="controls">
+                <button class="sub gachaBtn" onclick="drawGacha('normal')">
+                    ノーマルガチャ <span id="normalTicketCount">0</span>枚
+                </button>
+
+                <button class="sub gachaBtn" onclick="drawGacha('special')">
+                    SR以上ガチャ <span id="specialTicketCount">0</span>枚
+                </button>
+
+                <button class="sub gachaBtn" onclick="drawGacha('ultra')">
+                    UR以上ガチャ <span id="ultraTicketCount">0</span>枚
+                </button>
+            </div>
+
+            <div class="rewardPanel inlineReward">
+                <img id="rewardImage" class="rewardImage">
+                <video id="rewardVideo" class="rewardImage" autoplay loop muted playsinline style="display:none;"></video>
+                <div class="result" id="result"></div>
+            </div>
+
+            <p><a class="sub" href="index.html">← 戻る</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
